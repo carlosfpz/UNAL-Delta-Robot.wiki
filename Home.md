@@ -1,6 +1,4 @@
-UNAL-Delta-Robot wiki!
-
-
+UNAL-Delta-Robot
 
 [![UNAL Delta Robot - Prueba 1](https://img.youtube.com/vi/BmJoZr46KF0/0.jpg)](https://www.youtube.com/watch?v=BmJoZr46KF0 "UNAL Delta Robot - Nube de puntos con Matlab")
 

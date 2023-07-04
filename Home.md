@@ -8,6 +8,6 @@ Welcome to the UNAL-Delta-Robot wiki!
 
 [![UNAL Delta Robot - Dibujo de cuadrado velocidad lenta](https://img.youtube.com/vi/eoansKyiHTk/0.jpg)](https://www.youtube.com/watch?v=eoansKyiHTk "UNAL Delta Robot - Dibujo de cuadrado velocidad lenta")
 
-[![UNAL Delta Robot - Dibujo de cuadrado velocidad media](https://img.youtube.com/vi/DG88HJ6wZWs/0.jpg)](https://www.youtube.com/watch?v=DG88HJ6wZWs "UNAL Delta Robot - Dibujo de cuadrado velocidad media")
+[![UNAL Delta Robot - Dibujo de cuadrado velocidad media](https://img.youtube.com/vi/72XcBUcUIQQ/0.jpg)](https://www.youtube.com/watch?v=72XcBUcUIQQ "UNAL Delta Robot - Dibujo de cuadrado velocidad media")
 
 [![UNAL Delta Robot - Dibujo de cuadrado velocidad rápida](https://img.youtube.com/vi/DG88HJ6wZWs/0.jpg)](https://www.youtube.com/watch?v=DG88HJ6wZWs "UNAL Delta Robot - Dibujo de cuadrado velocidad rápida")

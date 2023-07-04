@@ -15,3 +15,8 @@ UNAL-Delta-Robot wiki!
 [![UNAL Delta Robot - Dibujo de cuadrado velocidad media](https://img.youtube.com/vi/72XcBUcUIQQ/0.jpg)](https://www.youtube.com/watch?v=72XcBUcUIQQ "UNAL Delta Robot - Dibujo de cuadrados concéntricos con velocidad media")
 
 [![UNAL Delta Robot - Dibujo de cuadrado velocidad rápida](https://img.youtube.com/vi/ekjVIYUt76k/0.jpg)](https://www.youtube.com/watch?v=ekjVIYUt76k "UNAL Delta Robot - Dibujo de cuadrados concéntricos con velocidad rápida")
+
+[![UNAL Delta Robot - Dibujo de cuadrado velocidad rápida](https://img.youtube.com/vi/ecBf3OzGkUA/0.jpg)](https://www.youtube.com/watch?v=ecBf3OzGkUA "UNAL Delta Robot - Sistemas ciberfísicos (Ejercicio 1)")
+
+[![UNAL Delta Robot - Dibujo de cuadrado velocidad rápida](https://img.youtube.com/vi/WdXk9A-EFS8/0.jpg)](https://www.youtube.com/watch?v=WdXk9A-EFS8 "UNAL Delta Robot - Sistemas ciberfísicos (Ejercicio 2)")
+

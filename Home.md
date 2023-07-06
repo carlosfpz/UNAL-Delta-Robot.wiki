@@ -1,5 +1,9 @@
 <h1 align="center"> INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO</h1>
 
+<p align="center"> 
+Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
+</p>
+
 <h3 align="center"> Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial </h3>
 <h3 align="center"> Universidad Nacional de Colombia </h3>
 <h3 align="center"> Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica </h3>

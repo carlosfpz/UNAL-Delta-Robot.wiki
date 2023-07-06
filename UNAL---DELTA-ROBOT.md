@@ -1,25 +1,40 @@
-# INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO
+<h1 align="center"> INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO</h1>
 
-Trabajo de grado presentado como requisito parcial para optar al título de:
-Magíster en Automatización Industrial 
+<h3 align="center"> Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial </h3>
+<h3 align="center"> Universidad Nacional de Colombia </h3>
+<h3 align="center"> Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica </h3>
+<h3 align="center"> Línea de Investigación: Automatización, control y mecatrónica </h3>
+<h3 align="center"> Bogotá, Colombia </h3>
+<h3 align="center"> 2023 </h3>
+<h3 align="center"> Trabajo realizado por: Carlos Francisco Pinto Zárate </h3>
+<h3 align="center"> Director: Pedro Fabián Cárdenas Herrera Ing. Ms. Dr. </h3>
+<h3 align="center"> Codirector: Victor Hugo Grisales Palacio Ing. Ph.D. </h3>
 
-Universidad Nacional de Colombia
-Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
-Línea de Investigación: Automatización, control y mecatrónica
-Bogotá, Colombia
+***
+<p align="justify"> 
+El propósito de este trabajo final de maestría es diseñar, desarrollar, construir e integrar un prototipo de robot de arquitectura paralela tipo delta con un modelo de fábrica virtual de pick and place haciendo uso de un gemelo digital y funcionalidades ciberfísicas; el enfoque planteado contempla el desarrollo e implementación de una arquitectura de hardware y de software que comprenda los diferentes elementos mecatrónicos involucrados en un robot
+delta para una aplicación industrial, partiendo de trabajos desarrollados previamente por estudiantes de la Universidad Nacional de Colombia. 
+</p>
 
-Trabajo realizado por: Carlos Francisco Pinto Zárate
-Director: Pedro Fabián Cárdenas Herrera Ing. Ms. Dr.
-Codirector: Victor Hugo Grisales Palacio Ing. Ph.D.
+<p align="justify"> 
+Para esto, se inicia con el desarrollo de un gemelo digital que permita comprobar movimientos, posibles colisiones y el espacio de trabajo del robot. Posteriormente, se procede a construir un prototipo de robot delta, se realizan rutinas de control y se implementan los modelos matemáticos de cinemática directa y cinemática inversa dentro del controlador físico del robot. Por último, haciendo uso de funcionalidades ciberfísicas, se integra el prototipo de robot delta construido, con un modelo de fábrica virtual de pick and place.
+</p>
+
+<p align="justify"> 
+En este documento se presentan las bases matemáticas para poder desarrollar un robot delta de tres grados de libertad haciendo uso de tres actuadores rotacionales, las cuales son válidas para cualquier tamaño de robot, requiriendo la modificación de cuatro valores dimensionales; para su aplicación, demostración y entendimiento, se presenta paso a paso el desarrollo del robot, se realizan ejemplos prácticos de cinemática directa e inversa de manera numérica y gráfica. Para concluir, se describen los resultados obtenidos y las recomendaciones para realizar una aplicación de pick and place, integrando el prototipo de robot delta construido con un modelo de fábrica virtual haciendo uso de funcionalidades ciberfísicas.
+</p>
 
 ***
 
-El propósito de este trabajo final de maestría es diseñar, desarrollar, construir e integrar un prototipo de robot de arquitectura paralela tipo delta con un modelo de fábrica virtual de pick and place haciendo uso de un gemelo digital y funcionalidades ciberfísicas; el enfoque planteado contempla el desarrollo e implementación de una arquitectura de hardware y de software que comprenda los diferentes elementos mecatrónicos involucrados en un robot
-delta para una aplicación industrial, partiendo de trabajos desarrollados previamente por estudiantes de la Universidad Nacional de Colombia.
+<h3 align="center"> Fotos del desarrollo del prototipo </h3>
 
-Para esto, se inicia con el desarrollo de un gemelo digital que permita comprobar movimientos, posibles colisiones y el espacio de trabajo del robot. Posteriormente, se procede a construir un prototipo de robot delta, se realizan rutinas de control y se implementan los modelos matemáticos de cinemática directa y cinemática inversa dentro del controlador físico del robot. Por último, haciendo uso de funcionalidades ciberfísicas, se integra el prototipo de robot delta construido, con un modelo de fábrica virtual de pick and place.
+***
 
-En este documento se presentan las bases matemáticas para poder desarrollar un robot delta de tres grados de libertad haciendo uso de tres actuadores rotacionales, las cuales son válidas para cualquier tamaño de robot, requiriendo la modificación de cuatro valores dimensionales; para su aplicación, demostración y entendimiento, se presenta paso a paso el desarrollo del robot, se realizan ejemplos prácticos de cinemática directa e inversa de manera numérica y gráfica. Para concluir, se describen los resultados obtenidos y las recomendaciones para realizar una aplicación de pick and place, integrando el prototipo de robot delta construido con un modelo de fábrica virtual haciendo uso de funcionalidades ciberfísicas.
+<h3 align="center"> Videos demostrativos del desarrollo del prototipo </h3>
+
+<p align="center">
+// Your content
+</p>
 
 [![UNAL Delta Robot - Prueba 1](https://img.youtube.com/vi/BmJoZr46KF0/0.jpg)](https://www.youtube.com/watch?v=BmJoZr46KF0 "UNAL Delta Robot - Nube de puntos con Matlab")
 

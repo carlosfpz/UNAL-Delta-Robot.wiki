@@ -1,18 +1,17 @@
+<html>
+<body>
+
 <h1 align="center"> INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO</h1>
 
-<p align="center"> 
-Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
-</p>
-
-<h3 align="center"> Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial </h3>
-<h3 align="center"> Universidad Nacional de Colombia </h3>
-<h3 align="center"> Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica </h3>
-<h3 align="center"> Línea de Investigación: Automatización, control y mecatrónica </h3>
-<h3 align="center"> Bogotá, Colombia </h3>
-<h3 align="center"> 2023 </h3>
-<h3 align="center"> Trabajo realizado por: Carlos Francisco Pinto Zárate </h3>
-<h3 align="center"> Director: Pedro Fabián Cárdenas Herrera Ing. Ms. Dr. </h3>
-<h3 align="center"> Codirector: Victor Hugo Grisales Palacio Ing. Ph.D. </h3>
+<p align="center"> <strong> Trabajo realizado por: Carlos Francisco Pinto Zárate </strong> </p>
+<p align="center"> <strong> Director: Pedro Fabián Cárdenas Herrera Ing. Ms. Dr. </strong> </p>
+<p align="center"> <strong> Codirector: Victor Hugo Grisales Palacio Ing. Ph.D. </strong> </p>
+<p align="center"> <strong> Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial </strong> </p>
+<p align="center"> <strong> Universidad Nacional de Colombia </strong> </p>
+<p align="center"> <strong> Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica </strong> </p>
+<p align="center"> <strong> Línea de Investigación: Automatización, control y mecatrónica </strong> </p>
+<p align="center"> <strong> Bogotá, Colombia </strong> </p>
+<p align="center"> <strong> 2023 </strong> </p>
 
 ***
 <p align="justify"> 
@@ -32,13 +31,11 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 
 <h3 align="center"> Fotos del desarrollo del prototipo </h3>
 
+
+
 ***
 
 <h3 align="center"> Videos demostrativos del desarrollo del prototipo </h3>
-
-<p align="center">
-// Your content
-</p>
 
 [![UNAL Delta Robot - Prueba 1](https://img.youtube.com/vi/BmJoZr46KF0/0.jpg)](https://www.youtube.com/watch?v=BmJoZr46KF0 "UNAL Delta Robot - Nube de puntos con Matlab")
 
@@ -58,3 +55,5 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 
 [![UNAL Delta Robot - Dibujo de cuadrado velocidad rápida](https://img.youtube.com/vi/WdXk9A-EFS8/0.jpg)](https://www.youtube.com/watch?v=WdXk9A-EFS8 "UNAL Delta Robot - Sistemas ciberfísicos (Ejercicio 2)")
 
+</body>
+</html>

@@ -1,8 +1,8 @@
 # INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO
 
-Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
-Universidad Nacional de Colombia
-Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
+## Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
+## Universidad Nacional de Colombia
+## Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
 
 
 El prop´osito de este trabajo final de maestr´ıa es dise˜nar, desarrollar, construir e integrar un prototipo de robot de arquitectura paralela tipo delta con un modelo de f´abrica virtual de pick and place haciendo uso de un gemelo digital y funcionalidades ciberf´ısicas; el enfoque planteado contempla el desarrollo e implementaci´on de una arquitectura de hardware y de software que comprenda los diferentes elementos mecatr´onicos involucrados en un robot

@@ -1,4 +1,4 @@
-**### INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO**
+**INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO **
 
 Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
 Universidad Nacional de Colombia

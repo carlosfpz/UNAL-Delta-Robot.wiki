@@ -27,6 +27,8 @@ Para esto, se inicia con el desarrollo de un gemelo digital que permita comproba
 En este documento se presentan las bases matemáticas para poder desarrollar un robot delta de tres grados de libertad haciendo uso de tres actuadores rotacionales, las cuales son válidas para cualquier tamaño de robot, requiriendo la modificación de cuatro valores dimensionales; para su aplicación, demostración y entendimiento, se presenta paso a paso el desarrollo del robot, se realizan ejemplos prácticos de cinemática directa e inversa de manera numérica y gráfica. Para concluir, se describen los resultados obtenidos y las recomendaciones para realizar una aplicación de pick and place, integrando el prototipo de robot delta construido con un modelo de fábrica virtual haciendo uso de funcionalidades ciberfísicas.
 </p>
 
+***
+
 [[Fotos]]
 
 [[Videos]]

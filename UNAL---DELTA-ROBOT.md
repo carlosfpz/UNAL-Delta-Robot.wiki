@@ -1,16 +1,16 @@
 # INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO
 
-## Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
-## Universidad Nacional de Colombia
-## Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
+Trabajo de grado presentado como requisito parcial para optar al título de: Magíster en Automatización Industrial
+Universidad Nacional de Colombia
+Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
+***
 
+El propósito de este trabajo final de maestría es diseñar, desarrollar, construir e integrar un prototipo de robot de arquitectura paralela tipo delta con un modelo de fábrica virtual de pick and place haciendo uso de un gemelo digital y funcionalidades ciberfísicas; el enfoque planteado contempla el desarrollo e implementación de una arquitectura de hardware y de software que comprenda los diferentes elementos mecatrónicos involucrados en un robot
+delta para una aplicación industrial, partiendo de trabajos desarrollados previamente por estudiantes de la Universidad Nacional de Colombia.
 
-El prop´osito de este trabajo final de maestr´ıa es dise˜nar, desarrollar, construir e integrar un prototipo de robot de arquitectura paralela tipo delta con un modelo de f´abrica virtual de pick and place haciendo uso de un gemelo digital y funcionalidades ciberf´ısicas; el enfoque planteado contempla el desarrollo e implementaci´on de una arquitectura de hardware y de software que comprenda los diferentes elementos mecatr´onicos involucrados en un robot
-delta para una aplicaci´on industrial, partiendo de trabajos desarrollados previamente por estudiantes de la Universidad Nacional de Colombia.
+Para esto, se inicia con el desarrollo de un gemelo digital que permita comprobar movimientos, posibles colisiones y el espacio de trabajo del robot. Posteriormente, se procede a construir un prototipo de robot delta, se realizan rutinas de control y se implementan los modelos matemáticos de cinemática directa y cinemática inversa dentro del controlador físico del robot. Por último, haciendo uso de funcionalidades ciberfísicas, se integra el prototipo de robot delta construido, con un modelo de fábrica virtual de pick and place.
 
-Para esto, se inicia con el desarrollo de un gemelo digital que permita comprobar movimientos, posibles colisiones y el espacio de trabajo del robot. Posteriormente, se procede a construir un prototipo de robot delta, se realizan rutinas de control y se implementan los modelos matem´aticos de cinem´atica directa y cinem´atica inversa dentro del controlador f´ısico del robot. Por ´ultimo, haciendo uso de funcionalidades ciberf´ısicas, se integra el prototipo de robot delta construido, con un modelo de f´abrica virtual de pick and place.
-
-En este documento se presentan las bases matem´aticas para poder desarrollar un robot delta de tres grados de libertad haciendo uso de tres actuadores rotacionales, las cuales son v´alidas para cualquier tama˜no de robot, requiriendo la modificaci´on de cuatro valores dimensionales; para su aplicaci´on, demostraci´on y entendimiento, se presenta paso a paso el desarrollo del robot, se realizan ejemplos pr´acticos de cinem´atica directa e inversa de manera num´erica y gr´afica. Para concluir, se describen los resultados obtenidos y las recomendaciones para realizar una aplicaci´on de pick and place, integrando el prototipo de robot delta construido con un modelo de f´abrica virtual haciendo uso de funcionalidades ciberf´ısicas.
+En este documento se presentan las bases matemáticas para poder desarrollar un robot delta de tres grados de libertad haciendo uso de tres actuadores rotacionales, las cuales son válidas para cualquier tamaño de robot, requiriendo la modificación de cuatro valores dimensionales; para su aplicación, demostración y entendimiento, se presenta paso a paso el desarrollo del robot, se realizan ejemplos prácticos de cinemática directa e inversa de manera numérica y gráfica. Para concluir, se describen los resultados obtenidos y las recomendaciones para realizar una aplicación de pick and place, integrando el prototipo de robot delta construido con un modelo de fábrica virtual haciendo uso de funcionalidades ciberfísicas.
 
 [![UNAL Delta Robot - Prueba 1](https://img.youtube.com/vi/BmJoZr46KF0/0.jpg)](https://www.youtube.com/watch?v=BmJoZr46KF0 "UNAL Delta Robot - Nube de puntos con Matlab")
 

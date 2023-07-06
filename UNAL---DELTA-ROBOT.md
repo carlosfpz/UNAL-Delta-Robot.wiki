@@ -1,8 +1,12 @@
 # INTEGRACIÓN DE UN ROBOT DE ARQUITECTURA PARALELA TIPO DELTA A UN SISTEMA DE PRODUCCIÓN VIRTUALIZADO
 
 Trabajo de grado presentado como requisito parcial para optar al título de:
-Magíster en Automatización Industrial Universidad Nacional de Colombia
+Magíster en Automatización Industrial 
+
+Universidad Nacional de Colombia
 Facultad de Ingeniería, Departamento de Ingeniería Eléctrica y Electrónica
+Línea de Investigación: Automatización, control y mecatrónica
+Bogotá, Colombia
 
 Trabajo realizado por: Carlos Francisco Pinto Zárate
 Director: Pedro Fabián Cárdenas Herrera Ing. Ms. Dr.

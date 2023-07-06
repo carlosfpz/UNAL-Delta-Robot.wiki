@@ -1,7 +1,7 @@
 <html>
 <body>
 
-<h3 align="center"> Videos demostrativos del desarrollo del prototipo </h3>
+<p align="center"> <strong> Videos demostrativos del desarrollo del prototipo </strong> </p>
 
 [![UNAL Delta Robot - Prueba 1](https://img.youtube.com/vi/BmJoZr46KF0/0.jpg)](https://www.youtube.com/watch?v=BmJoZr46KF0 "UNAL Delta Robot - Nube de puntos con Matlab")
 

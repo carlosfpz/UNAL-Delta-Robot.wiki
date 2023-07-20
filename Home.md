@@ -30,6 +30,7 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 ***
 
 [[Fotos]]
+[[Pick and place]]
 
 [[Videos]]
 

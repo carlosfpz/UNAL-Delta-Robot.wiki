@@ -28,10 +28,13 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 </p>
 
 ***
+--Ejercicio de pick and place haciendo uso de sistemas ciberfísicos y Siemens Mechatronics Concept Designer:
+
+[[Pick and place]]
+
+--
 
 [[Fotos]]
-
-[[Pick and place con sistemas ciberfísicos]]
 
 [[Videos]]
 

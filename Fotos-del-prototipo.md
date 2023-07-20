@@ -1,8 +1,3 @@
-## IMÁGENES DEL DESARROLLO DEL ROBOT DELTA
-
----
-### Fotografías prototipo
-
 - Eslabón activo:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Parte_8.jpg)

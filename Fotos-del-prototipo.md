@@ -2,13 +2,13 @@
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Parte_8.jpg)
 
-- Ensamble eslabones activos:
-
-![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Ensamble_4.jpg)
-
 -Ensamble base fija:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210924_210545.jpg)
+
+- Ensamble eslabones activos:
+
+![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Ensamble_4.jpg)
 
 -Proceso de alineación:
 

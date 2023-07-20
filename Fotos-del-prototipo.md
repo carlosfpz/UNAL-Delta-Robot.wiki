@@ -23,7 +23,3 @@
 -Ensamble general del prototipo:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210928_215348.jpg)
-
----
-
-Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de una manera muy sencilla.

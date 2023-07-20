@@ -1,5 +1,3 @@
-### Diseño CAD
-
 - Eslabón activo:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/CAD/Eslabon_Activo.png)

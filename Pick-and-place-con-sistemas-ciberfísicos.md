@@ -2,7 +2,7 @@
 
 -Toma de dado:
 
-![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/MCD/Dado place.png)
+![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/MCD/Dado%20place.png)
 
 -Toma de carro de juguete:
 

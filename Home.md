@@ -30,9 +30,9 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 ***
 - Diseño CAD del prototipo: [[Diseño CAD]]
 
-- Ejercicio de pick and place haciendo uso de sistemas ciberfísicos y Siemens Mechatronics Concept Designer: [[Pick and place]]
-
 - Fotos del prototipo: [[Fotos del prototipo]]
+
+- Ejercicio de pick and place haciendo uso de sistemas ciberfísicos y Siemens Mechatronics Concept Designer: [[Pick and place]]
 
 - Videos: [[Videos del prototipo]]
 

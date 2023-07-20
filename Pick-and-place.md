@@ -1,4 +1,4 @@
-### Ejercicio de pick and place usando sistemas ciberfísicos (Siemens NX Mechatronics Concept Designer)
+Ejercicio de pick and place usando sistemas ciberfísicos (Siemens NX Mechatronics Concept Designer)
 
 -Selección y toma de dado:
 

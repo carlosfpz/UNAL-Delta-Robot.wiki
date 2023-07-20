@@ -6,15 +6,15 @@
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Ensamble_4.jpg)
 
+-Ensamble base fija:
+
+![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210924_210545.jpg)
+
 -Proceso de alineación:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210927_144552.jpg)
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210927_144619.jpg)
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210928_185014.jpg)
-
--Ensamble base fija:
-
-![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210924_210545.jpg)
 
 -Ensamble general del prototipo:
 

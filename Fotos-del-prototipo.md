@@ -6,10 +6,6 @@
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Ensamble_4.jpg)
 
-- Pinza robótica (gripper):
-
-![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Gripper_2.jpg)
-
 -Proceso de alineación:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210927_144552.jpg)
@@ -23,3 +19,7 @@
 -Ensamble general del prototipo:
 
 ![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/IMG_20210928_215348.jpg)
+
+- Pinza robótica (gripper):
+
+![](https://github.com/carlosfpz/UNAL-Delta-Robot/blob/main/Imagenes/Fotos/Gripper_2.jpg)

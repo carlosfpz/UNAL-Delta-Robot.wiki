@@ -32,7 +32,7 @@ En este documento se presentan las bases matemáticas para poder desarrollar un 
 
 - Fotos del prototipo: [[Fotos del prototipo]]
 
-- Ejercicio de pick and place haciendo uso de sistemas ciberfísicos (prototipo robot delta + fábrica digital): [[Pick and place]]
+- Ejercicio de pick and place haciendo uso de sistemas ciberfísicos (prototipo robot delta + fábrica digital): [[Ejercicio de pick and place]]
 
 - Videos: [[Videos del prototipo]]
 
